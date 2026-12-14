@@ -1,0 +1,10 @@
+# Keep course content and personal study files local by default.
+/*
+!/.gitignore
+!/README.md
+!/skills/
+/skills/**
+!/skills/final-review-pack/
+!/skills/final-review-pack/SKILL.md
+!/skills/final-review-pack/references/
+!/skills/final-review-pack/references/*.md
